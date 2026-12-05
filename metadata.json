@@ -1,0 +1,6 @@
+{
+  "name": "NGUPI — Safe Social Coffee Space",
+  "description": "Ruang aman untuk semua, ditemani kopi dan tawa. Because Ngupi Is Everyone's Rights.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
